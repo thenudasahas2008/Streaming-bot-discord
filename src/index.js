@@ -99,12 +99,12 @@ function createStatusEmbed(interaction) {
                 name: 'Pinned Channel',
                 value: voice.targetChannelId
                     ? `<#${voice.targetChannelId}>`
-                    : 'Not configured — Use /setvoice',
+                    : 'Not configured - Use /setvoice',
                 inline: true
             },
             {
                 name: 'Streaming URL',
-                value: streamUrl ? [Configured]() : 'Not configured — Use /setstream',
+                value: streamUrl ? [Configured]() : 'Not configured - Use /setstream',
                 inline: false
             },
             {

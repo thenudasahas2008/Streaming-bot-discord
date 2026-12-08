@@ -34,7 +34,7 @@ Unlike bots with arbitrary restrictions or resetting timers, **ZYRO** features a
   ```text
   🟣 Streaming: 12h 45m elapsed
   ```
-- **Persistent State Recovery:** Uptime is computed from reference start timestamps stored in `data/timer-state.json`. Even if the host restarts, the timer **never resets back to 0 or 5000**—it resumes its exact cumulative progress!
+- **Persistent State Recovery:** Uptime is computed from reference start timestamps stored in `data/timer-state.json`. Even if the host restarts, the timer **never resets back to 0 or 5000** - it resumes its exact cumulative progress!
 - **Customizable / Reset:** Server administrators can use `/reset [hours]` to reset or initialize the timer to any starting value (e.g. `0`, `100`, `5000`).
 
 ---
@@ -167,7 +167,7 @@ pm2 save
 
 | Variable | Required | Default | Description |
 | :--- | :---: | :---: | :--- |
-| `BOT_TOKEN` | **Yes** | — | Discord Bot Token from Discord Developer Portal. |
+| `BOT_TOKEN` | **Yes** | - | Discord Bot Token from Discord Developer Portal. |
 | `DEFAULT_STREAM_URL` | Optional | `""` | Fallback Twitch or YouTube live stream link. |
 | `BASE_ELAPSED_HOURS` | Optional | `0` | Starting hours for the timer (default: `0` for fresh start). |
 | `PORT` | Optional | `3000` | HTTP port for Render / UptimeRobot health check. |
